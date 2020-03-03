@@ -161,4 +161,4 @@ Ok, now lets rebuild and run again.
 Sweet now everything is working again! We can see the vue app is loading and functioning, clicking between home and about. If you view source you'll see we are getting our rendered vue app. 
 ![](https://firebasestorage.googleapis.com/v0/b/ams-examples.appspot.com/o/vue-ssr-example%2Fpart-5-complete.png?alt=media)
 
-Now we've got server side rendering kinda working! You'll notice it's not totally working yet because when you view the source for about you'll find it's the exact same as for home. We'll tackle this next.
+Now we've got server side rendering kinda working! You'll notice it's not totally working yet because when you view the source for about you'll find it's the exact same as for home and the page specific content isn't being rendered. This is because vue-router has no idea what the url is on the server. We'll tackle this next.
