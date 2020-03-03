@@ -130,6 +130,7 @@ Then we'll head back to our server-entry.js file and uncomment the template like
 var renderer = vueServerRenderer.createRenderer({
     template: htmlTemplate
 });
+```
 
 Now rebuild both the index file and the server file:
 ```
