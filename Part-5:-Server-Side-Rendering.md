@@ -34,7 +34,7 @@ export default () => {
 
 We're effectively wrapping our vue instance in a function which can be invoked from calling code. The other key piece to notice is that we're removed the call to $mount("#app"). This is because the server will not have access to the dom, thus there's nothing to mount to.
 
-## src/client-entry.js
+## src\client-entry.js
 Since we removed the entry point, we'll to create 2 new entry-points; one for the server and one for the client. Create the client-entry.js file under src. It'll be small file containing a reference to app-start. It'll create vue instance using the method we're bringing then it'll mount Vue to dom element. It can do that since this will be running only on the client (users web browser).
 ```js
 import appStart from "./app-start";
@@ -51,7 +51,7 @@ Now rebuild the client package using parcel build:
 Then debug again and validate that everything is still working.
 
 
-## server-entry.js
+## src\server-entry.js
 Now the start up logic has been placed in an environment independent location, we're ready to move on the server entry point. Let's add a server-entry.js file.
 ```js
 import fileStream from "fs";
