@@ -109,5 +109,20 @@ server.get("*", (request, response) => {
 Now let's restart and checkout out our work! Now any url that's not a satic file and not the favicon will get our app.
 
 
-## src\index.template.html
+## Serving, but not serving
+Now we've got a subtle problem that can confusing to even notice. Put a breakpoint in the handler above and try to inspect the text read from the file. If you navigate to the root, you'll notice that your breakpoint will not be hit but the page still loads. What's going on here?  
 
+The problem is that the static asset, index.html, is overriding our handler. I'm sure there's multitude of ways to solve this, for the purposes of our simple example here I'm opting to disable index resolution. Let's add this bit of configuration to our static files declaration:
+```js
+//Specifing a directory for static files
+server.use(express.static("./dist", {
+    index: false
+}));
+```
+
+If you're interested in more static asset options, you can check them out here:
+[https://expressjs.com/en/resources/middleware/serve-static.html](https://expressjs.com/en/resources/middleware/serve-static.html)
+
+Ok, now restart and hit the root again and we should hit our breakpoint.
+
+At this point we've now got express setup and serving our content. The next step is to add server side rendering.
