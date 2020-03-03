@@ -99,7 +99,7 @@ You'll want to stop and then restart parcel. When it's done doing it's thing, br
 ![](https://firebasestorage.googleapis.com/v0/b/ams-examples.appspot.com/o/vue-ssr-example%2Fpart-2-complete.png?alt=media)
 
 ## Parcel
-Let's take a few moments and talk about awesome parcel is. You probably didn't even notice it parcel automagically did a few things. Check out your package.json file. You'll notice these three packages have been added:
+Let's take a few moments and talk about how awesome parcel is. You probably didn't even notice it parcel automagically did a few things. Check out your package.json file. You'll notice these three packages have been added:
 
 ![](https://firebasestorage.googleapis.com/v0/b/ams-examples.appspot.com/o/vue-ssr-example%2Fpart-2-package-json.png?alt=media)
 
