@@ -1,5 +1,5 @@
 ## What is Hydration
-To help illustrate the problem we're going to address, let's modify Home.vue to mimic us waiting on data. We'll also add this serverPrefetch method, but I'm not going to explain that now. We'll cover in the next part. So just add and don't think too much on it.
+To help illustrate the problem we're going to address, let's modify Home.vue to mimic us waiting on UI to load. We'll also add this serverPrefetch method, but I'm not going to explain that now. We'll cover in the next part. So just add it and don't think too much on it.
 ```js
 export default {
     name: "Home",
