@@ -8,7 +8,7 @@ If you're not familiar with Vuex you can learn about it from their site:
 [https://vuex.vuejs.org/](https://vuex.vuejs.org/)
 
 Same with axios. The nice thing about axios is it runs on node and in the browser, which is very beneficial for us.
-https://github.com/axios/axios
+[https://github.com/axios/axios](https://github.com/axios/axios)
 
 ## Dependencies
 First we'll install vuex and axios:
