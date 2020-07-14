@@ -54,7 +54,7 @@ Open a browser to the url and see "Hello".
 ## src\pages\app.vue
 Let's go ahead and move app container to it's own file under pages. (though this isn't really a true page)
 
-Since we're getting into single file vue components with VSCode you'll want to make sure you have the Vuture
+Since we're getting into single file vue components with VSCode you'll want to make sure you have the Vuture plug-in
 [https://marketplace.visualstudio.com/items?itemName=octref.vetur](https://marketplace.visualstudio.com/items?itemName=octref.vetur)
 
 Here's the single file component contents:
