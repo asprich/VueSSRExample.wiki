@@ -5,7 +5,7 @@ If you just type "html" in VS Code, you can use the emmit auto-complete:
 
 ![](https://firebasestorage.googleapis.com/v0/b/ams-examples.appspot.com/o/vue-ssr-example%2Findex-emmit.png?alt=media)
 
-We'll an entry point div and a script reference to our next file:
+We'll add an entry point div and a script reference to our next file:
 ```html
 <!DOCTYPE html>
 <html lang="en">
